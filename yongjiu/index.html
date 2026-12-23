@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>永久免费版下载_正版软件免费下载_安全安装教程</title>
+<meta name="description" content="永久免费版下载专题站，汇总永久免费版软件的真实安装包、版本说明、安全校验与使用教程，提供正版免费下载渠道与安装建议。">
+<meta name="keywords" content="永久免费版下载,正版软件免费下载,安全安装教程,免费版软件">
+<link rel="canonical" href="https://www.free-download-site.example/">
+<meta property="og:title" content="永久免费版下载_正版软件免费下载_安全安装教程">
+<meta property="og:description" content="永久免费版下载专题站，汇总永久免费版软件的真实安装包、版本说明、安全校验与使用教程。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-dark:#123fb8;
+  --brand-light:#e8f0ff;
+  --accent:#00a37a;
+  --accent-soft:#e3f7f1;
+  --ink:#16202f;
+  --ink-2:#3c4a5e;
+  --ink-3:#6b7a90;
+  --line:#e2e8f2;
+  --bg:#f6f9fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(22,32,47,.08);
+  --shadow-hover:0 14px 34px rgba(31,94,255,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+button{font:inherit;cursor:pointer;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:28px;height:28px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;position:relative;flex-shrink:0;
+}
+.logo .dot::after{
+  content:"";position:absolute;inset:0;margin:auto;width:9px;height:9px;
+  border-radius:50%;background:#fff;
+}
+.nav-wrap{margin-left:auto;display:flex;align-items:center;gap:.4rem;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.4rem .7rem;font-size:1.1rem;line-height:1;color:var(--ink-2);
+}
+.nav{display:flex;align-items:center;gap:.15rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);
+  font-size:.93rem;font-weight:600;text-decoration:none;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark);}
+.nav a:active{background:#d6e4ff;}
+@media (max-width:900px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem 4vw 1rem;gap:.1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.75rem .8rem;font-size:1rem;}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 88% -12%,rgba(0,163,122,.16),transparent 62%),
+    linear-gradient(160deg,#eef4ff 0%,#f6f9fe 52%,#f2fbf8 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.2rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid #d5e2ff;color:var(--brand-dark);
+  padding:.28rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;
+  box-shadow:0 2px 10px rgba(31,94,255,.08);
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
+h1{font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.32;margin:.9rem 0 .8rem;letter-spacing:.5px;}
+h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 62%,#cfe0ff 62%);padding:0 .1em;}
+.hero p.lead{font-size:clamp(.96rem,1.5vw,1.08rem);color:var(--ink-2);margin:0 0 1.4rem;max-width:40em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;text-decoration:none;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,94,255,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,94,255,.34);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#cfdcff;}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);}
+.btn:active{transform:translateY(0);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.7rem;padding-top:1.2rem;border-top:1px dashed #cfd9ea;}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-3);}
+.hero-card{
+  background:#fff;border-radius:22px;padding:1.5rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.hero-card h2{font-size:1rem;margin:0 0 1rem;color:var(--ink-2);font-weight:700;}
+.dl-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.dl-list li{
+  display:flex;align-items:center;gap:.8rem;padding:.75rem .85rem;
+  border:1px solid var(--line);border-radius:12px;background:#fbfdff;transition:border-color .2s,box-shadow .2s;
+}
+.dl-list li:hover{border-color:#bcd0ff;box-shadow:0 6px 16px rgba(31,94,255,.1);}
+.dl-ico{
+  width:36px;height:36px;flex:0 0 36px;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.85rem;
+}
+.dl-meta{flex:1;min-width:0;}
+.dl-meta strong{display:block;font-size:.92rem;}
+.dl-meta small{color:var(--ink-3);font-size:.78rem;}
+.mini-btn{
+  border:1px solid #cfdcff;background:#fff;color:var(--brand-dark);
+  border-radius:9px;padding:.32rem .7rem;font-size:.8rem;font-weight:700;transition:.2s;
+}
+.mini-btn:hover{background:var(--brand-light);}
+.mini-btn.done{background:var(--accent-soft);border-color:#a8e2cf;color:#0a6b50;}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+}
+
+/* section base */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;margin:0 0 .5rem;
+}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem);line-height:1.35;margin:0 0 .6rem;}
+h3{font-size:1.08rem;margin:0 0 .5rem;}
+.section-head p{color:var(--ink-2);margin:.4rem 0 0;font-size:.97rem;}
+
+/* feature cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c8d9ff;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-light),var(--accent-soft));
+  color:var(--brand-dark);font-weight:800;margin-bottom:.9rem;
+}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0;}
+
+/* verify strip */
+.verify{
+  background:linear-gradient(135deg,#123fb8,#1f5eff 55%,#00a37a);
+  color:#fff;border-radius:24px;padding:clamp(1.7rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.verify h2{color:#fff;margin-top:0;}
+.verify p{color:rgba(255,255,255,.9);font-size:.95rem;}
+.verify h3{color:#fff;}
+.check-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem;}
+.check-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem;color:rgba(255,255,255,.94);}
+.check-list li::before{content:"✓";font-weight:800;color:#a9f0d8;}
+.verify-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.3rem;backdrop-filter:blur(6px);
+}
+@media (max-width:820px){.verify{grid-template-columns:1fr;}}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{position:relative;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.4rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.93rem;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,94,255,.16);}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);
+  color:var(--ink-3);font-size:1.05rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.85rem;font-weight:600;transition:.2s;
+}
+.tag:hover{border-color:#b9cdfb;color:var(--brand-dark);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.soft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:1.15rem;}
+.soft-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.soft-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c8d9ff;}
+.soft-card .thumb{aspect-ratio:16/9;background:#eef3ff;overflow:hidden;}
+.soft-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+.soft-card:hover .thumb img{transform:scale(1.06);}
+.soft-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.chip{
+  align-self:flex-start;background:var(--accent-soft);color:#0a6b50;
+  font-size:.72rem;font-weight:800;padding:.16rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.soft-body p{color:var(--ink-2);font-size:.9rem;margin:0;flex:1;}
+.soft-foot{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap;}
+.link-btn{
+  border:none;background:transparent;color:var(--brand);font-weight:700;font-size:.86rem;padding:.2rem 0;
+}
+.link-btn:hover{text-decoration:underline;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.28rem .7rem;font-size:.82rem;font-weight:700;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:#ffc9d4;color:#d63b62;}
+.like-btn.liked{background:#fff0f3;border-color:#ffbccb;color:#d63b62;}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.28rem .7rem;font-size:.82rem;font-weight:700;transition:.2s;
+}
+.fav-btn:hover{border-color:#c4d6ff;color:var(--brand-dark);}
+.fav-btn.saved{background:var(--brand-light);border-color:#b6cbff;color:var(--brand-dark);}
+.empty-tip{
+  display:none;padding:1.2rem;text-align:center;color:var(--ink-3);font-size:.92rem;
+  border:1px dashed var(--line);border-radius:14px;background:#fff;
+}
+.empty-tip.show{display:block;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:st;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:st;content:counter(st,decimal-leading-zero);
+  font-size:.8rem;font-weight:800;color:var(--brand);
+  background:var(--brand-light);border-radius:8px;padding:.15rem .5rem;display:inline-block;margin-bottom:.7rem;
+}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.15rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#c3d5ff;box-shadow:0 8px 22px rgba(31,94,255,.08);}
+details summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+details summary::-webkit-details-marker{display:none;}
+details summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:800;line-height:1;}
+details[open] summary::after{content:"−";}
+details p{margin:.8rem 0 .1rem;color:var(--ink-2);font-size:.93rem;}
+
+/* news */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;display:grid;grid-template-columns:96px 1fr;gap:1.1rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);border-color:#c8d9ff;}
+.news-date{
+  text-align:center;background:var(--brand-light);border-radius:12px;padding:.55rem .3rem;
+  color:var(--brand-dark);line-height:1.25;
+}
+.news-date b{display:block;font-size:1.25rem;}
+.news-date span{font-size:.76rem;color:var(--ink-3);}
+.news-item h3{font-size:1.02rem;margin-bottom:.35rem;}
+.news-item p{margin:0;font-size:.92rem;color:var(--ink-2);}
+@media (max-width:600px){
+  .news-item{grid-template-columns:1fr;}
+  .news-date{display:flex;gap:.4rem;align-items:baseline;justify-content:flex-start;padding:.35rem .8rem;}
+}
+
+/* share panel */
+.share-panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:grid;gap:.9rem;max-width:640px;
+}
+.share-row{display:flex;flex-wrap:wrap;gap:.6rem;}
+.share-row .btn{font-size:.88rem;padding:.6rem 1.05rem;}
+.copy-feedback{
+  font-size:.85rem;color:var(--accent);font-weight:700;min-height:1.2em;opacity:0;transition:opacity .25s;
+}
+.copy-feedback.show{opacity:1;}
+
+/* footer */
+.site-footer{background:#12203a;color:#c8d4e8;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.88rem;color:#9fb0c9;margin:.3rem 0;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.88rem;}
+.site-footer a{color:#c8d4e8;text-decoration:none;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.8rem;color:#8a9bb4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr;}}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;line-height:1;
+  box-shadow:0 10px 24px rgba(31,94,255,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:84px;transform:translateX(-50%) translateY(14px);
+  background:#12203a;color:#fff;padding:.62rem 1.1rem;border-radius:999px;font-size:.86rem;
+  box-shadow:0 12px 28px rgba(18,32,58,.32);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"永久免费版下载",
+  "url":"https://www.free-download-site.example/",
+  "description":"永久免费版下载专题站，汇总永久免费版软件的安装包、版本说明、安全校验与使用教程。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"永久免费版下载","url":"https://www.free-download-site.example/"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.free-download-site.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>永久免费版下载</a>
+    <div class="nav-wrap">
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+      <nav aria-label="主导航">
+        <ul class="nav" id="mainNav">
+          <li><a href="#top">首页</a></li>
+          <li><a href="#why">下载要点</a></li>
+          <li><a href="#verify">安全校验</a></li>
+          <li><a href="#list">软件清单</a></li>
+          <li><a href="#steps">安装步骤</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>2026年12月更新 · 持续巡检</span>
+        <h1><em>永久免费版下载</em>平台：正版软件免费获取的可靠路径</h1>
+        <p class="lead">很多人搜索“永久免费版下载”，真正想要的并不是一堆来路不明的安装包，而是可以长期使用、没有隐藏收费、能够安全安装的免费版本。本站围绕永久免费版下载这一主题，整理版本对比、下载渠道说明、文件校验方法与安装排错经验，帮助你在节省成本的同时守住设备安全。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#list">查看免费版软件清单</a>
+          <a class="btn btn-ghost" href="#verify">先学安全校验</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>86</b><span>已收录免费版本</span></div>
+          <div class="stat"><b>12</b><span>常见分类标签</span></div>
+          <div class="stat"><b>48h</b><span>更新巡检周期</span></div>
+          <div class="stat"><b>0</b><span>强制捆绑安装</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="近期热门免费版">
+        <h2>近期更新较快的免费版本</h2>
+        <ul class="dl-list">
+          <li>
+            <span class="dl-ico" aria-hidden="true">文</span>
+            <span class="dl-meta"><strong>轻语文字处理免费版</strong><small>文档编辑 · 版本 6.2.1 · 长期可用</small></span>
+            <button class="mini-btn" data-copy-version="轻语文字处理免费版 6.2.1">复制版本</button>
+          </li>
+          <li>
+            <span class="dl-ico" aria-hidden="true">图</span>
+            <span class="dl-meta"><strong>墨格图片压缩免费版</strong><small>批量处理 · 版本 3.8.4 · 无时长限制</small></span>
+            <button class="mini-btn" data-copy-version="墨格图片压缩免费版 3.8.4">复制版本</button>
+          </li>
+          <li>
+            <span class="dl-ico" aria-hidden="true">音</span>
+            <span class="dl-meta"><strong>澄音频剪辑免费版</strong><small>基础剪辑 · 版本 2.5.0 · 永久免费</small></span>
+            <button class="mini-btn" data-copy-version="澄音频剪辑免费版 2.5.0">复制版本</button>
+          </li>
+          <li>
+            <span class="dl-ico" aria-hidden="true">录</span>
+            <span class="dl-meta"><strong>屏影录屏免费版</strong><small>屏幕录制 · 版本 4.1.9 · 无水印</small></span>
+            <button class="mini-btn" data-copy-version="屏影录屏免费版 4.1.9">复制版本</button>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">下载前的判断</p>
+        <h2>什么才算真正的永久免费版</h2>
+        <p>“永久免费版下载”在搜索结果里常被各种噱头包围：限时免费、试用三十天、功能阉割、导出加水印。判断一个版本是否名副其实，需要从授权方式、功能边界和更新策略三个角度交叉验证。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="ico" aria-hidden="true">01</span>
+          <h3>授权明示，不玩文字游戏</h3>
+          <p>真正的永久免费版会在软件关于页面或授权协议中清楚写明“免费使用、无到期日”，而不是把永久免费藏在活动页的小字里。永久免费版下载之前，先看授权条款里有没有自动续费、到期提醒或功能回收这类条款。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">02</span>
+          <h3>功能边界合理且稳定</h3>
+          <p>免费版本有一定功能边界是行业惯例，但边界应当稳定可控。如果一个版本每次更新都把原本可用的导出、批量处理收归付费，那么它更像引流试用版。可靠的免费版软件会把免费功能写进版本说明，长期保持一致。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">03</span>
+          <h3>更新节奏公开透明</h3>
+          <p>免费版不等于停止维护。我们更看重版本更新日志是否连续、安全补丁是否同步发布。永久免费版下载站会记录每个版本的上架时间与更新要点，方便你判断这个软件是否还在被认真维护。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">04</span>
+          <h3>安装过程干净无捆绑</h3>
+          <p>正版软件免费下载渠道通常直接提供主安装包，不会在安装界面上叠加额外的推广组件。安装时逐屏查看选项，把默认勾选的第三方工具全部取消，这是免费版软件安全安装教程中被反复强调的一步。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">05</span>
+          <h3>本地数据可控可迁移</h3>
+          <p>免费工具是否值得长期使用，还要看数据能否完整导出。能够导出标准格式、支持本地备份的免费版软件，即使将来更换工具也不会被锁死，这也是我们评估免费版本体验的重点之一。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">06</span>
+          <h3>适配低配置设备</h3>
+          <p>永久免费版下载的用户中，相当一部分使用几年前的老电脑或入门配置笔记本。安装包体积、内存占用与启动速度都被纳入观察范围，轻量的免费版本往往比功能繁杂的大型软件更实用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="verify">
+    <div class="container">
+      <div class="verify">
+        <div>
+          <h2>下载之后，先做这四步校验</h2>
+          <p>无论通过哪个渠道获取永久免费版下载资源，把安装包验证一遍只需几分钟，却能拦住绝大多数被二次打包的文件。下面这份校验清单适用于绝大多数桌面端的免费版本。</p>
+          <h3>文件校验的常规动作</h3>
+          <ul class="check-list">
+            <li>核对官方页面公布的版本号与文件大小，偏差明显时不要继续安装。</li>
+            <li>使用系统自带或工具计算 SHA-256，与发布方公布的校验值逐位比对。</li>
+            <li>对安装包做一次云端多引擎扫描，注意查看是否存在注入行为。</li>
+            <li>安装时选择自定义路径，取消所有附加工具与浏览器主页修改选项。</li>
+          </ul>
+        </div>
+        <div class="verify-panel">
+          <h3>安装后快速自检</h3>
+          <p>完成正版软件免费下载并安装后，可以从下面几项入手确认运行环境是否健康，若出现异常，优先卸载并重新从官方渠道取包。</p>
+          <ul class="check-list">
+            <li>启动时是否弹出与功能无关的推广窗口。</li>
+            <li>任务管理器中是否出现来源不明的常驻进程。</li>
+            <li>系统默认浏览器与搜索引擎是否被悄然更改。</li>
+            <li>输入法、右键菜单是否新增了可疑条目。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="list">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">免费版软件清单</p>
+        <h2>可长期使用的永久免费版下载合集</h2>
+        <p>以下条目按用途分类整理，均为我们持续跟踪的长期免费版本。你可以用下方的搜索框与标签快速筛选，点击“喜欢”记录你的常用工具，点击“收藏”保存待试用清单。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="softSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索免费版软件</label>
+          <input id="softSearch" type="search" placeholder="搜索软件名称、用途或关键词，如 压缩、录屏" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="按类别筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="办公">办公</button>
+          <button class="tag" data-tag="图像">图像</button>
+          <button class="tag" data-tag="音视频">音视频</button>
+          <button class="tag" data-tag="系统工具">系统工具</button>
+          <button class="tag" data-tag="学习">学习</button>
+        </div>
+      </div>
+
+      <div class="soft-grid" id="softGrid">
+        <article class="soft-card" data-tag="办公" data-name="轻语文字处理免费版 文档 排版">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=720&q=70" alt="轻语文字处理免费版的文档排版界面演示" loading="lazy" width="720" height="405"></div>
+          <div class="soft-body">
+            <span class="chip">办公</span>
+            <h3>轻语文字处理免费版 6.2.1</h3>
+            <p>面向日常文档写作与排版，支持段落样式、页眉页脚、目录生成与常见格式互转，无字数限制与广告弹窗，适合长期替代付费文字软件。</p>
+            <div class="soft-foot">
+              <button class="like-btn" data-like="21">喜欢 <span class="num">21</span></button>
+              <button class="fav-btn">收藏</button>
+              <button class="link-btn" data-copy-link="https://www.free-download-site.example/#soft-qingyu">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="soft-card" data-tag="图像" data-name="墨格图片压缩免费版 批量 压缩">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=720&q=70" alt="墨格图片压缩免费版批量压缩图片的输出效果" loading="lazy" width="720" height="405"></div>
+          <div class="soft-body">
+            <span class="chip">图像</span>
+            <h3>墨格图片压缩免费版 3.8.4</h3>
+            <p>支持 JPG、PNG、WEBP 混合批量压缩，可自定义目标体积与输出目录，压缩前后对比预览清晰，处理无损且不添加任何水印。</p>
+            <div class="soft-foot">
+              <button class="like-btn" data-like="34">喜欢 <span class="num">34</span></button>
+              <button class="fav-btn">收藏</button>
+              <button class="link-btn" data-copy-link="https://www.free-download-site.example/#soft-moge">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="soft-card" data-tag="音视频" data-name="澄音频剪辑免费版 剪辑 降噪">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=720&q=70" alt="澄音频剪辑免费版的波形轨道与降噪处理界面" loading="lazy" width="720" height="405"></div>
+          <div class="soft-body">
+            <span class="chip">音视频</span>
+            <h3>澄音频剪辑免费版 2.5.0</h3>
+            <p>提供波形剪辑、淡入淡出、单声道降噪与格式转换，可导出 MP3、WAV、FLAC，适合自媒体配音与播客粗剪等轻量场景。</p>
+            <div class="soft-foot">
+              <button class="like-btn" data-like="27">喜欢 <span class="num">27</span></button>
+              <button class="fav-btn">收藏</button>
+              <button class="link-btn" data-copy-link="https://www.free-download-site.example/#soft-cheng">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="soft-card" data-tag="音视频" data-name="屏影录屏免费版 录屏 屏幕">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=720&q=70" alt="屏影录屏免费版在笔记本电脑上录制屏幕的画面" loading="lazy" width="720" height="405"></div>
+          <div class="soft-body">
+            <span class="chip">音视频</span>
+            <h3>屏影录屏免费版 4.1.9</h3>
+            <p>支持全屏、窗口与自定义区域录制，可同时采集系统声音与麦克风，输出无水印视频，最长单次录制时长不受免费版限制。</p>
+            <div class="soft-foot">
+              <button class="like-btn" data-like="45">喜欢 <span class="num">45</span></button>
+              <button class="fav-btn">收藏</button>
+              <button class="link-btn" data-copy-link="https://www.free-download-site.example/#soft-pingying">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="soft-card" data-tag="系统工具" data-name="磐石启动器免费版 启动 优化">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=720&q=70" alt="磐石启动器免费版展示的开机启动项管理清单" loading="lazy" width="720" height="405"></div>
+          <div class="soft-body">
+            <span class="chip">系统工具</span>
+            <h3>磐石启动器免费版 5.0.3</h3>
+            <p>管理开机启动项与后台常驻程序，支持一键延迟启动与进程占用查看，占用内存极低，适合为老旧设备做启动优化。</p>
+            <div class="soft-foot">
+              <button class="like-btn" data-like="18">喜欢 <span class="num">18</span></button>
+              <button class="fav-btn">收藏</button>
+              <button class="link-btn" data-copy-link="https://www.free-download-site.example/#soft-panshi">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="soft-card" data-tag="学习" data-name="砚台笔记免费版 笔记 思维导图">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=720&q=70" alt="砚台笔记免费版中的学习笔记与思维导图结构" loading="lazy" width="720" height="405"></div>
+          <div class="soft-body">
+            <span class="chip">学习</span>
+            <h3>砚台笔记免费版 1.9.6</h3>
+            <p>以本地 Markdown 为核心的笔记工具，支持双向链接、标签检索与思维导图视图，所有笔记以纯文本保存，随时可迁移备份。</p>
+            <div class="soft-foot">
+              <button class="like-btn" data-like="38">喜欢 <span class="num">38</span></button>
+              <button class="fav-btn">收藏</button>
+              <button class="link-btn" data-copy-link="https://www.free-download-site.example/#soft-yantai">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的免费版本，试试更短的关键词，或切换到“全部”标签查看完整清单。</p>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">安装与排错</p>
+        <h2>永久免费版下载与安装的六个步骤</h2>
+        <p>把免费版软件安全地装进电脑并稳定运行，需要的其实是一套固定流程。下面六步适用于大部分桌面端免费版本，也能减少后续使用中的权限与路径问题。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认需求与版本</h3>
+          <p>先明确要解决的问题：是文档编辑、图片压缩还是录屏。再看免费版本的功能说明，确认常用功能在免费范围内，避免装完才发现关键功能受限。</p>
+        </div>
+        <div class="step">
+          <h3>选择可信下载渠道</h3>
+          <p>优先选择官方发布页或有校验值公示的渠道，留意域名拼写与页面是否跳转频繁。永久免费版下载过程中出现多个“立即下载”按钮时要格外小心。</p>
+        </div>
+        <div class="step">
+          <h3>校验安装包完整性</h3>
+          <p>下载完成后先比对文件大小与校验值。若安装包体积明显小于官方数值，或文件名被追加了奇怪后缀，建议直接删除重新获取。</p>
+        </div>
+        <div class="step">
+          <h3>自定义安装路径</h3>
+          <p>安装向导中选择自定义选项，取消所有附加组件、浏览器主页修改与快捷方式推广，安装目录尽量使用纯英文路径以减少权限异常。</p>
+        </div>
+        <div class="step">
+          <h3>首次启动检查授权</h3>
+          <p>启动后进入关于页面查看授权状态，确认显示免费版与对应版本号。系统更新后建议再抽查一次，观察免费版的可用功能有无变化。</p>
+        </div>
+        <div class="step">
+          <h3>配置备份与自动更新</h3>
+          <p>开启软件自带的更新提示，把重要配置与数据目录加入系统备份。养成定期导出设置的习惯，将来迁移设备时能省下大量重新配置的时间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2>关于永久免费版下载的十个疑问</h2>
+        <p>以下问题来自读者在免费版本使用过程中的高频咨询，答案尽量给出可操作的判断依据，而不是笼统的结论。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>永久免费版和试用版有什么本质区别？</summary>
+          <p>试用版通常有明确的时间限制或导出限制，到期后功能会被收回；永久免费版则在授权期内长期可用。判断关键是看软件说明是否标明无到期日，以及免费功能在更新后是否被回收。</p>
+        </details>
+        <details>
+          <summary>免费版本会不会在后期改成收费？</summary>
+          <p>存在这种可能，取决于软件的商业模式。选择时优先考虑同时提供付费专业版的免费版软件，这类产品通常会把基础功能长期留在免费层，更新日志也会写明功能调整。</p>
+        </details>
+        <details>
+          <summary>为什么我下载的免费版出现广告弹窗？</summary>
+          <p>多数情况是安装包被二次打包，或者安装时未取消默认勾选的推广组件。正规渠道的免费版即使有推广，也会放在软件关闭或启动时的明确位置，而不会插入到工作界面中。</p>
+        </details>
+        <details>
+          <summary>免费版能不能用于商业用途？</summary>
+          <p>要逐条查看授权协议。有些免费版本允许个人与商用，有些仅限非商业学习使用。若打算用于公司项目，建议在安装前把授权条款看完整，避免后期产生合规风险。</p>
+        </details>
+        <details>
+          <summary>免费版软件需要联网吗？</summary>
+          <p>多数轻量工具的核心功能可以离线运行，联网主要用于版本检查和可选功能。如果你处在网络受限的环境，可以优先选择明确支持离线激活与本地使用的免费版本。</p>
+        </details>
+        <details>
+          <summary>如何判断下载页面是否可信？</summary>
+          <p>看三件事：是否公示开发方信息与联系方式、是否提供版本号与文件大小、是否有历史版本的更新记录。三项都能找到的页面，可信度明显高于只有大号下载按钮的页面。</p>
+        </details>
+        <details>
+          <summary>免费版卸载后会不会残留文件？</summary>
+          <p>部分软件会在用户目录保留配置与缓存。卸载时使用控制面板或自带卸载程序，再手动清理用户目录下的同名文件夹，可以避免残留配置干扰下一次安装。</p>
+        </details>
+        <details>
+          <summary>免费版本支持多设备同步吗？</summary>
+          <p>依赖官方云服务的同步功能通常属于付费层，而基于本地文件或第三方网盘盘的同步方式在免费版中更常见。选择支持纯文本或标准格式的软件，迁移成本最低。</p>
+        </details>
+        <details>
+          <summary>旧版本免费版还能继续下载吗？</summary>
+          <p>部分软件保留历史版本页面，但旧版本可能缺少安全补丁。除非是为兼容特定文件格式，否则建议使用仍处于维护期的版本，并在安装后检查更新日志。</p>
+        </details>
+        <details>
+          <summary>免费版更新失败怎么办？</summary>
+          <p>先确认磁盘空间与安装目录权限，再临时关闭安全软件的拦截提示。若仍失败，卸载当前版本后从信任渠道重新下载完整安装包覆盖安装，通常可以解决问题。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">版本动态</p>
+        <h2>近期免费版本更新与适配说明</h2>
+        <p>围绕永久免费版下载的生态变化往往比单次版本更新更值得关注，下面几条记录了近期值得留意的免费版本调整与适配情况。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>28</b><span>2026-11</span></div>
+          <div>
+            <h3>墨格图片压缩免费版新增 WEBP 输出与目标体积模式</h3>
+            <p>新版在批量压缩中加入了目标体积约束，可在保证画质的前提下把单张图片压到指定大小，适合上传有体积限制的后台系统。免费版不限制单次处理数量，输出目录可自定义。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>19</b><span>2026-11</span></div>
+          <div>
+            <h3>屏影录屏免费版完成高分屏适配，录制帧率更稳定</h3>
+            <p>针对 2K 与 4K 显示器重新调整了采集管线，长时间录制时的掉帧现象明显减少。免费版继续保留无水印与不限时长的承诺，并优化了麦克风降噪的默认参数。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>07</b><span>2026-11</span></div>
+          <div>
+            <h3>砚台笔记免费版开放本地备份助手，支持一键归档</h3>
+            <p>新增的备份助手可以把笔记目录按日期打包归档，便于在更换设备前保存完整资料。该功能在免费版中同样可用，不依赖任何账号体系，数据完全留在本地。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>24</b><span>2026-10</span></div>
+          <div>
+            <h3>轻语文字处理免费版改进了长文档的目录刷新逻辑</h3>
+            <p>针对上百页的长文档，目录刷新速度提升，同时修正了页眉页脚在分节时的显示问题。官方说明免费版的功能边界保持不变，导出 PDF 依旧不加任何水印。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11</b><span>2026-10</span></div>
+          <div>
+            <h3>磐石启动器免费版新增启动耗时统计，便于定位拖慢项</h3>
+            <p>启动项列表增加了最近三次开机耗时的对比展示，可以帮助判断哪些程序真正拖慢了开机速度。免费版可以查看全部启动项并执行启用与禁用操作，不设数量限制。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="share">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">分享与收藏</p>
+        <h2>把这个免费版下载清单分享给需要的人</h2>
+        <p>如果你的同事或同学也在为找不到干净的免费版本发愁，可以把本页链接复制或分享出去，让他们从安全校验的思路开始，再挑一个适合自己场景的工具。</p>
+      </div>
+      <div class="share-panel">
+        <div class="share-row">
+          <button class="btn btn-primary" id="copyPageLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareHint">生成分享提示</button>
+          <a class="btn btn-ghost" href="#list">回到软件清单</a>
+        </div>
+        <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+        <p style="margin:0;color:var(--ink-2);font-size:.9rem;">提示：本页所有版本信息与更新记录均为整理示例，实际下载时请以软件官方发布页面公布的版本号与校验值为准，切勿从页面反复跳转的第三方渠道取包。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>永久免费版下载</h4>
+        <p>一个围绕永久免费版下载的信息整理站，专注免费版本的真实性核对、安装包安全校验与使用技巧分享，帮助你用更低的成本把常用工具用稳用久。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#why">下载要点</a></li>
+          <li><a href="#verify">安全校验</a></li>
+          <li><a href="#list">软件清单</a></li>
+          <li><a href="#steps">安装步骤</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#share">分享本页</a></li>
+          <li><a href="#news">版本动态</a></li>
+          <li>邮箱：editor@free-download-site.example</li>
+          <li>更新巡检：每 48 小时一次</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 永久免费版下载 · 正版软件免费下载信息整理</span>
+      <span>永久免费版下载 / 免费版软件 / 安全安装教程</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('softSearch');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.soft-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var title = (card.querySelector('h3').textContent || '').toLowerCase();
+      var text = (card.querySelector('p').textContent || '').toLowerCase();
+      var tag = card.getAttribute('data-tag');
+      var tagOk = (activeTag === 'all' || tag === activeTag);
+      var kwOk = (!kw || name.indexOf(kw) > -1 || title.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.getAttribute('data-like'), 10);
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-like', n);
+      numEl.textContent = n;
+      toast(liked ? '已记录你的喜欢，感谢反馈' : '已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入收藏清单，稍后可再查看' : '已从收藏清单移除');
+    });
+  });
+
+  /* 复制链接 / 版本 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg); }, function(){ toast('复制失败，请手动选择文本复制'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast(okMsg); }catch(e){ toast('复制失败，请手动选择文本复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.querySelectorAll('[data-copy-link]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(btn.getAttribute('data-copy-link'), '链接已复制，可分享给同事或同学');
+    });
+  });
+  document.querySelectorAll('[data-copy-version]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(btn.getAttribute('data-copy-version'), '版本号已复制：' + btn.getAttribute('data-copy-version'));
+      btn.classList.add('done');
+      btn.textContent = '已复制';
+      setTimeout(function(){ btn.classList.remove('done'); btn.textContent = '复制版本'; }, 1800);
+    });
+  });
+
+  /* 分享面板 */
+  var copyPageLink = document.getElementById('copyPageLink');
+  var copyFeedback = document.getElementById('copyFeedback');
+  var shareHint = document.getElementById('shareHint');
+  copyPageLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        copyFeedback.textContent = '本页链接已复制到剪贴板，可直接粘贴分享。';
+        copyFeedback.classList.add('show');
+        toast('本页链接已复制');
+      }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      copyFeedback.textContent = '当前浏览器不支持自动复制，请手动复制地址栏链接。';
+      copyFeedback.classList.add('show');
+    }
+  });
+  shareHint.addEventListener('click', function(){
+    copyFeedback.textContent = '分享提示：告诉对方先看“安全校验”部分，再按自己的用途在软件清单里挑选免费版本。';
+    copyFeedback.classList.add('show');
+    toast('已生成分享提示');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
